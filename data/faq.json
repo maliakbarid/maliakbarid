@@ -1,0 +1,32 @@
+[
+  {
+    "id": "FAQ-01",
+    "judul": "Estimasi pengiriman",
+    "kata_kunci": ["pengiriman paket kurir ongkir ekspedisi kirim", "estimasi sampai tiba resi"],
+    "jawaban": "Pesanan dikirim dalam 1–2 hari kerja. Estimasi kedatangan dan nomor resi tersedia di detail pesanan setelah paket diserahkan ke kurir."
+  },
+  {
+    "id": "FAQ-02",
+    "judul": "Retur barang",
+    "kata_kunci": ["retur pengembalian kembalikan barang tukar rusak", "batas waktu ajukan terima"],
+    "jawaban": "Ajukan retur dalam 7 hari kalender sejak barang diterima melalui detail pesanan. Sertakan nomor pesanan dan foto kondisi barang saat mengajukan retur."
+  },
+  {
+    "id": "FAQ-03",
+    "judul": "Metode pembayaran",
+    "kata_kunci": ["pembayaran bayar transfer bank", "virtual account dompet digital qris"],
+    "jawaban": "Toko menerima pembayaran melalui transfer virtual account dan QRIS. Pilih metode pembayaran saat checkout untuk melihat instruksinya."
+  },
+  {
+    "id": "FAQ-04",
+    "judul": "Faktur pesanan",
+    "kata_kunci": ["faktur invoice nota kuitansi struk", "bukti unduh transaksi"],
+    "jawaban": "Setelah pembayaran berhasil, buka detail pesanan dan pilih Unduh Faktur untuk menyimpan salinan faktur."
+  },
+  {
+    "id": "FAQ-05",
+    "judul": "Ketersediaan produk",
+    "kata_kunci": ["stok ketersediaan tersedia habis", "produk varian ukuran restock"],
+    "jawaban": "Status stok terlihat setelah memilih varian pada halaman produk. Jika varian habis, gunakan pilihan notifikasi stok pada halaman tersebut."
+  }
+]
